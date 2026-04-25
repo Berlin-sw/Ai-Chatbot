@@ -1,0 +1,1625 @@
+[
+  {
+    "id": 1,
+    "title": "Cloud Architect",
+    "company": "Coders Hub",
+    "location": "Delhi",
+    "skills": [
+      "Spark",
+      "PostgreSQL",
+      "React",
+      "PyTorch",
+      "Flask"
+    ],
+    "description": "Exciting opportunity for a Cloud Architect at Coders Hub in Delhi. Join our dynamic team to work on cutting-edge projects involving Spark, PostgreSQL."
+  },
+  {
+    "id": 2,
+    "title": "Data Scientist",
+    "company": "Data Sphere",
+    "location": "Noida",
+    "skills": [
+      "SQL",
+      "Kotlin",
+      "Node.js",
+      "Swift",
+      "PostgreSQL"
+    ],
+    "description": "Exciting opportunity for a Data Scientist at Data Sphere in Noida. Join our dynamic team to work on cutting-edge projects involving SQL, Kotlin."
+  },
+  {
+    "id": 3,
+    "title": "Mobile App Developer",
+    "company": "Swift Logic",
+    "location": "Noida",
+    "skills": [
+      "AWS",
+      "Tableau",
+      "PostgreSQL",
+      "Kotlin"
+    ],
+    "description": "Exciting opportunity for a Mobile App Developer at Swift Logic in Noida. Join our dynamic team to work on cutting-edge projects involving AWS, Tableau."
+  },
+  {
+    "id": 4,
+    "title": "Full Stack Developer",
+    "company": "Skyline Tech",
+    "location": "Bangalore",
+    "skills": [
+      "C#",
+      "Git",
+      "Django"
+    ],
+    "description": "Exciting opportunity for a Full Stack Developer at Skyline Tech in Bangalore. Join our dynamic team to work on cutting-edge projects involving C#, Git."
+  },
+  {
+    "id": 5,
+    "title": "Node.js Developer",
+    "company": "NextGen Systems",
+    "location": "Ahmedabad",
+    "skills": [
+      "Java",
+      "Flutter",
+      "Node.js"
+    ],
+    "description": "Exciting opportunity for a Node.js Developer at NextGen Systems in Ahmedabad. Join our dynamic team to work on cutting-edge projects involving Java, Flutter."
+  },
+  {
+    "id": 6,
+    "title": "Full Stack Developer",
+    "company": "Skyline Tech",
+    "location": "Chennai",
+    "skills": [
+      "React",
+      "Kubernetes",
+      "Express",
+      "Vue",
+      "Flask"
+    ],
+    "description": "Exciting opportunity for a Full Stack Developer at Skyline Tech in Chennai. Join our dynamic team to work on cutting-edge projects involving React, Kubernetes."
+  },
+  {
+    "id": 7,
+    "title": "Cloud Architect",
+    "company": "Data Sphere",
+    "location": "Ahmedabad",
+    "skills": [
+      "Docker",
+      "Flask",
+      "JavaScript",
+      "AWS",
+      "Flutter"
+    ],
+    "description": "Exciting opportunity for a Cloud Architect at Data Sphere in Ahmedabad. Join our dynamic team to work on cutting-edge projects involving Docker, Flask."
+  },
+  {
+    "id": 8,
+    "title": "Product Manager",
+    "company": "NextGen Systems",
+    "location": "Delhi",
+    "skills": [
+      "Swift",
+      "Node.js",
+      "C#",
+      "Hadoop"
+    ],
+    "description": "Exciting opportunity for a Product Manager at NextGen Systems in Delhi. Join our dynamic team to work on cutting-edge projects involving Swift, Node.js."
+  },
+  {
+    "id": 9,
+    "title": "Mobile App Developer",
+    "company": "Coders Hub",
+    "location": "Mumbai",
+    "skills": [
+      "Flutter",
+      "PostgreSQL",
+      "Kubernetes",
+      "Git"
+    ],
+    "description": "Exciting opportunity for a Mobile App Developer at Coders Hub in Mumbai. Join our dynamic team to work on cutting-edge projects involving Flutter, PostgreSQL."
+  },
+  {
+    "id": 10,
+    "title": "Product Manager",
+    "company": "Swift Logic",
+    "location": "Noida",
+    "skills": [
+      "Vue",
+      "Tableau",
+      "Hadoop",
+      "Docker",
+      "Kubernetes"
+    ],
+    "description": "Exciting opportunity for a Product Manager at Swift Logic in Noida. Join our dynamic team to work on cutting-edge projects involving Vue, Tableau."
+  },
+  {
+    "id": 11,
+    "title": "Embedded Systems Engineer",
+    "company": "Logic Gate",
+    "location": "Ahmedabad",
+    "skills": [
+      "Hadoop",
+      "Swift",
+      "JavaScript"
+    ],
+    "description": "Exciting opportunity for a Embedded Systems Engineer at Logic Gate in Ahmedabad. Join our dynamic team to work on cutting-edge projects involving Hadoop, Swift."
+  },
+  {
+    "id": 12,
+    "title": "Data Analyst",
+    "company": "Skyline Tech",
+    "location": "Ahmedabad",
+    "skills": [
+      "Spark",
+      "Vue",
+      "MongoDB",
+      "Git",
+      "Flutter"
+    ],
+    "description": "Exciting opportunity for a Data Analyst at Skyline Tech in Ahmedabad. Join our dynamic team to work on cutting-edge projects involving Spark, Vue."
+  },
+  {
+    "id": 13,
+    "title": "Cybersecurity Analyst",
+    "company": "Vantage Point",
+    "location": "Ahmedabad",
+    "skills": [
+      "Node.js",
+      "Spark",
+      "Express",
+      "Angular",
+      "PyTorch"
+    ],
+    "description": "Exciting opportunity for a Cybersecurity Analyst at Vantage Point in Ahmedabad. Join our dynamic team to work on cutting-edge projects involving Node.js, Spark."
+  },
+  {
+    "id": 14,
+    "title": "UI/UX Designer",
+    "company": "Pinnacle IT",
+    "location": "Noida",
+    "skills": [
+      "Angular",
+      "Swift",
+      "Pandas",
+      "Flutter",
+      "Django"
+    ],
+    "description": "Exciting opportunity for a UI/UX Designer at Pinnacle IT in Noida. Join our dynamic team to work on cutting-edge projects involving Angular, Swift."
+  },
+  {
+    "id": 15,
+    "title": "Cloud Architect",
+    "company": "Alpha Corp",
+    "location": "Remote",
+    "skills": [
+      "JavaScript",
+      "Rust",
+      "Git"
+    ],
+    "description": "Exciting opportunity for a Cloud Architect at Alpha Corp in Remote. Join our dynamic team to work on cutting-edge projects involving JavaScript, Rust."
+  },
+  {
+    "id": 16,
+    "title": "PHP Developer",
+    "company": "Global Tech",
+    "location": "Indore",
+    "skills": [
+      "TensorFlow",
+      "Go",
+      "Python",
+      "C++"
+    ],
+    "description": "Exciting opportunity for a PHP Developer at Global Tech in Indore. Join our dynamic team to work on cutting-edge projects involving TensorFlow, Go."
+  },
+  {
+    "id": 17,
+    "title": "System Administrator",
+    "company": "Vantage Point",
+    "location": "Pune",
+    "skills": [
+      "C++",
+      "TensorFlow",
+      "Go"
+    ],
+    "description": "Exciting opportunity for a System Administrator at Vantage Point in Pune. Join our dynamic team to work on cutting-edge projects involving C++, TensorFlow."
+  },
+  {
+    "id": 18,
+    "title": "Full Stack Developer",
+    "company": "Pixel Perfect",
+    "location": "Remote",
+    "skills": [
+      "Spark",
+      "PyTorch",
+      "React",
+      "MongoDB"
+    ],
+    "description": "Exciting opportunity for a Full Stack Developer at Pixel Perfect in Remote. Join our dynamic team to work on cutting-edge projects involving Spark, PyTorch."
+  },
+  {
+    "id": 19,
+    "title": "Java Developer",
+    "company": "Data Sphere",
+    "location": "Ahmedabad",
+    "skills": [
+      "TensorFlow",
+      "Swift",
+      "Django"
+    ],
+    "description": "Exciting opportunity for a Java Developer at Data Sphere in Ahmedabad. Join our dynamic team to work on cutting-edge projects involving TensorFlow, Swift."
+  },
+  {
+    "id": 20,
+    "title": "Cybersecurity Analyst",
+    "company": "Pixel Perfect",
+    "location": "Remote",
+    "skills": [
+      "Go",
+      "AWS",
+      "Node.js",
+      "Flutter"
+    ],
+    "description": "Exciting opportunity for a Cybersecurity Analyst at Pixel Perfect in Remote. Join our dynamic team to work on cutting-edge projects involving Go, AWS."
+  },
+  {
+    "id": 21,
+    "title": "Full Stack Developer",
+    "company": "Skyline Tech",
+    "location": "Hyderabad",
+    "skills": [
+      "Tableau",
+      "Spark",
+      "Go",
+      "SQL",
+      "JavaScript"
+    ],
+    "description": "Exciting opportunity for a Full Stack Developer at Skyline Tech in Hyderabad. Join our dynamic team to work on cutting-edge projects involving Tableau, Spark."
+  },
+  {
+    "id": 22,
+    "title": "Mobile App Developer",
+    "company": "Logic Gate",
+    "location": "Hyderabad",
+    "skills": [
+      "Vue",
+      "Pandas",
+      "Flask"
+    ],
+    "description": "Exciting opportunity for a Mobile App Developer at Logic Gate in Hyderabad. Join our dynamic team to work on cutting-edge projects involving Vue, Pandas."
+  },
+  {
+    "id": 23,
+    "title": "Mobile App Developer",
+    "company": "Coders Hub",
+    "location": "Jaipur",
+    "skills": [
+      "Flutter",
+      "Express",
+      "Azure",
+      "Rust"
+    ],
+    "description": "Exciting opportunity for a Mobile App Developer at Coders Hub in Jaipur. Join our dynamic team to work on cutting-edge projects involving Flutter, Express."
+  },
+  {
+    "id": 24,
+    "title": "Mobile App Developer",
+    "company": "Alpha Corp",
+    "location": "Remote",
+    "skills": [
+      "SQL",
+      "Hadoop",
+      "Express",
+      "Tableau",
+      "PostgreSQL"
+    ],
+    "description": "Exciting opportunity for a Mobile App Developer at Alpha Corp in Remote. Join our dynamic team to work on cutting-edge projects involving SQL, Hadoop."
+  },
+  {
+    "id": 25,
+    "title": "Frontend Developer",
+    "company": "Logic Gate",
+    "location": "Bangalore",
+    "skills": [
+      "Flutter",
+      "PyTorch",
+      "Vue",
+      "Hadoop"
+    ],
+    "description": "Exciting opportunity for a Frontend Developer at Logic Gate in Bangalore. Join our dynamic team to work on cutting-edge projects involving Flutter, PyTorch."
+  },
+  {
+    "id": 26,
+    "title": "Cybersecurity Analyst",
+    "company": "Logic Gate",
+    "location": "Gurgaon",
+    "skills": [
+      "Angular",
+      "JavaScript",
+      "Git"
+    ],
+    "description": "Exciting opportunity for a Cybersecurity Analyst at Logic Gate in Gurgaon. Join our dynamic team to work on cutting-edge projects involving Angular, JavaScript."
+  },
+  {
+    "id": 27,
+    "title": "Data Analyst",
+    "company": "NextGen Systems",
+    "location": "Jaipur",
+    "skills": [
+      "Node.js",
+      "Flutter",
+      "Pandas",
+      "Git"
+    ],
+    "description": "Exciting opportunity for a Data Analyst at NextGen Systems in Jaipur. Join our dynamic team to work on cutting-edge projects involving Node.js, Flutter."
+  },
+  {
+    "id": 28,
+    "title": "Full Stack Developer",
+    "company": "Data Sphere",
+    "location": "Indore",
+    "skills": [
+      "Kubernetes",
+      "SQL",
+      "Node.js"
+    ],
+    "description": "Exciting opportunity for a Full Stack Developer at Data Sphere in Indore. Join our dynamic team to work on cutting-edge projects involving Kubernetes, SQL."
+  },
+  {
+    "id": 29,
+    "title": "Backend Developer",
+    "company": "Alpha Corp",
+    "location": "Indore",
+    "skills": [
+      "MongoDB",
+      "Pandas",
+      "Node.js",
+      "Azure",
+      "C#"
+    ],
+    "description": "Exciting opportunity for a Backend Developer at Alpha Corp in Indore. Join our dynamic team to work on cutting-edge projects involving MongoDB, Pandas."
+  },
+  {
+    "id": 30,
+    "title": "Software Engineer",
+    "company": "Vantage Point",
+    "location": "Ahmedabad",
+    "skills": [
+      "Tableau",
+      "Django",
+      "Flutter",
+      "Angular",
+      "Azure"
+    ],
+    "description": "Exciting opportunity for a Software Engineer at Vantage Point in Ahmedabad. Join our dynamic team to work on cutting-edge projects involving Tableau, Django."
+  },
+  {
+    "id": 31,
+    "title": "Product Manager",
+    "company": "Alpha Corp",
+    "location": "Jaipur",
+    "skills": [
+      "Django",
+      "Git",
+      "PyTorch"
+    ],
+    "description": "Exciting opportunity for a Product Manager at Alpha Corp in Jaipur. Join our dynamic team to work on cutting-edge projects involving Django, Git."
+  },
+  {
+    "id": 32,
+    "title": "Product Manager",
+    "company": "Swift Logic",
+    "location": "Noida",
+    "skills": [
+      "PostgreSQL",
+      "Flask",
+      "TensorFlow"
+    ],
+    "description": "Exciting opportunity for a Product Manager at Swift Logic in Noida. Join our dynamic team to work on cutting-edge projects involving PostgreSQL, Flask."
+  },
+  {
+    "id": 33,
+    "title": "PHP Developer",
+    "company": "Global Tech",
+    "location": "Noida",
+    "skills": [
+      "C#",
+      "Spring Boot",
+      "Django",
+      "Java"
+    ],
+    "description": "Exciting opportunity for a PHP Developer at Global Tech in Noida. Join our dynamic team to work on cutting-edge projects involving C#, Spring Boot."
+  },
+  {
+    "id": 34,
+    "title": "System Administrator",
+    "company": "Web Solutions",
+    "location": "Noida",
+    "skills": [
+      "Tableau",
+      "Express",
+      "C#"
+    ],
+    "description": "Exciting opportunity for a System Administrator at Web Solutions in Noida. Join our dynamic team to work on cutting-edge projects involving Tableau, Express."
+  },
+  {
+    "id": 35,
+    "title": "Embedded Systems Engineer",
+    "company": "NextGen Systems",
+    "location": "Indore",
+    "skills": [
+      "Kotlin",
+      "Rust",
+      "Swift",
+      "Docker",
+      "Git"
+    ],
+    "description": "Exciting opportunity for a Embedded Systems Engineer at NextGen Systems in Indore. Join our dynamic team to work on cutting-edge projects involving Kotlin, Rust."
+  },
+  {
+    "id": 36,
+    "title": "Mobile App Developer",
+    "company": "Future Soft",
+    "location": "Gurgaon",
+    "skills": [
+      "Docker",
+      "Python",
+      "SQL"
+    ],
+    "description": "Exciting opportunity for a Mobile App Developer at Future Soft in Gurgaon. Join our dynamic team to work on cutting-edge projects involving Docker, Python."
+  },
+  {
+    "id": 37,
+    "title": "React Developer",
+    "company": "Pinnacle IT",
+    "location": "Hyderabad",
+    "skills": [
+      "C#",
+      "AWS",
+      "JavaScript"
+    ],
+    "description": "Exciting opportunity for a React Developer at Pinnacle IT in Hyderabad. Join our dynamic team to work on cutting-edge projects involving C#, AWS."
+  },
+  {
+    "id": 38,
+    "title": "QA Automation Engineer",
+    "company": "Cloud Nine",
+    "location": "Bangalore",
+    "skills": [
+      "Spring Boot",
+      "SQL",
+      "Node.js",
+      "Docker",
+      "Spark"
+    ],
+    "description": "Exciting opportunity for a QA Automation Engineer at Cloud Nine in Bangalore. Join our dynamic team to work on cutting-edge projects involving Spring Boot, SQL."
+  },
+  {
+    "id": 39,
+    "title": "Frontend Developer",
+    "company": "Web Solutions",
+    "location": "Chennai",
+    "skills": [
+      "Java",
+      "C++",
+      "PostgreSQL",
+      "Django",
+      "AWS"
+    ],
+    "description": "Exciting opportunity for a Frontend Developer at Web Solutions in Chennai. Join our dynamic team to work on cutting-edge projects involving Java, C++."
+  },
+  {
+    "id": 40,
+    "title": "Data Analyst",
+    "company": "Swift Logic",
+    "location": "Noida",
+    "skills": [
+      "Azure",
+      "PostgreSQL",
+      "SQL",
+      "Rust"
+    ],
+    "description": "Exciting opportunity for a Data Analyst at Swift Logic in Noida. Join our dynamic team to work on cutting-edge projects involving Azure, PostgreSQL."
+  },
+  {
+    "id": 41,
+    "title": "QA Automation Engineer",
+    "company": "Alpha Corp",
+    "location": "Bangalore",
+    "skills": [
+      "SQL",
+      "Spring Boot",
+      "Azure",
+      "Git",
+      "Tableau"
+    ],
+    "description": "Exciting opportunity for a QA Automation Engineer at Alpha Corp in Bangalore. Join our dynamic team to work on cutting-edge projects involving SQL, Spring Boot."
+  },
+  {
+    "id": 42,
+    "title": "Backend Developer",
+    "company": "Global Tech",
+    "location": "Pune",
+    "skills": [
+      "Git",
+      "Swift",
+      "AWS",
+      "Java",
+      "Docker"
+    ],
+    "description": "Exciting opportunity for a Backend Developer at Global Tech in Pune. Join our dynamic team to work on cutting-edge projects involving Git, Swift."
+  },
+  {
+    "id": 43,
+    "title": "Embedded Systems Engineer",
+    "company": "Data Sphere",
+    "location": "Pune",
+    "skills": [
+      "Kubernetes",
+      "PyTorch",
+      "Vue",
+      "Flutter",
+      "Node.js"
+    ],
+    "description": "Exciting opportunity for a Embedded Systems Engineer at Data Sphere in Pune. Join our dynamic team to work on cutting-edge projects involving Kubernetes, PyTorch."
+  },
+  {
+    "id": 44,
+    "title": "DevOps Engineer",
+    "company": "Coders Hub",
+    "location": "Remote",
+    "skills": [
+      "PostgreSQL",
+      "React",
+      "Tableau",
+      "MongoDB",
+      "Go"
+    ],
+    "description": "Exciting opportunity for a DevOps Engineer at Coders Hub in Remote. Join our dynamic team to work on cutting-edge projects involving PostgreSQL, React."
+  },
+  {
+    "id": 45,
+    "title": "Blockchain Developer",
+    "company": "Tech Synergy",
+    "location": "Hyderabad",
+    "skills": [
+      "Flask",
+      "Django",
+      "PostgreSQL",
+      "Kotlin"
+    ],
+    "description": "Exciting opportunity for a Blockchain Developer at Tech Synergy in Hyderabad. Join our dynamic team to work on cutting-edge projects involving Flask, Django."
+  },
+  {
+    "id": 46,
+    "title": "Technical Architect",
+    "company": "Coders Hub",
+    "location": "Jaipur",
+    "skills": [
+      "Spark",
+      "Docker",
+      "Express",
+      "React"
+    ],
+    "description": "Exciting opportunity for a Technical Architect at Coders Hub in Jaipur. Join our dynamic team to work on cutting-edge projects involving Spark, Docker."
+  },
+  {
+    "id": 47,
+    "title": "Node.js Developer",
+    "company": "Data Sphere",
+    "location": "Chennai",
+    "skills": [
+      "Swift",
+      "Spring Boot",
+      "Vue"
+    ],
+    "description": "Exciting opportunity for a Node.js Developer at Data Sphere in Chennai. Join our dynamic team to work on cutting-edge projects involving Swift, Spring Boot."
+  },
+  {
+    "id": 48,
+    "title": "Software Engineer",
+    "company": "Skyline Tech",
+    "location": "Bangalore",
+    "skills": [
+      "Flutter",
+      "TensorFlow",
+      "PyTorch",
+      "React"
+    ],
+    "description": "Exciting opportunity for a Software Engineer at Skyline Tech in Bangalore. Join our dynamic team to work on cutting-edge projects involving Flutter, TensorFlow."
+  },
+  {
+    "id": 49,
+    "title": "Blockchain Developer",
+    "company": "Tech Giants",
+    "location": "Indore",
+    "skills": [
+      "Kubernetes",
+      "Angular",
+      "TensorFlow"
+    ],
+    "description": "Exciting opportunity for a Blockchain Developer at Tech Giants in Indore. Join our dynamic team to work on cutting-edge projects involving Kubernetes, Angular."
+  },
+  {
+    "id": 50,
+    "title": "Cloud Architect",
+    "company": "Vantage Point",
+    "location": "Gurgaon",
+    "skills": [
+      "Vue",
+      "Kubernetes",
+      "TensorFlow",
+      "Docker",
+      "AWS"
+    ],
+    "description": "Exciting opportunity for a Cloud Architect at Vantage Point in Gurgaon. Join our dynamic team to work on cutting-edge projects involving Vue, Kubernetes."
+  },
+  {
+    "id": 51,
+    "title": "Cybersecurity Analyst",
+    "company": "Coders Hub",
+    "location": "Pune",
+    "skills": [
+      "Swift",
+      "TensorFlow",
+      "JavaScript",
+      "Angular",
+      "Git"
+    ],
+    "description": "Exciting opportunity for a Cybersecurity Analyst at Coders Hub in Pune. Join our dynamic team to work on cutting-edge projects involving Swift, TensorFlow."
+  },
+  {
+    "id": 52,
+    "title": "Python Developer",
+    "company": "Global Tech",
+    "location": "Delhi",
+    "skills": [
+      "Rust",
+      "Express",
+      "Node.js"
+    ],
+    "description": "Exciting opportunity for a Python Developer at Global Tech in Delhi. Join our dynamic team to work on cutting-edge projects involving Rust, Express."
+  },
+  {
+    "id": 53,
+    "title": "Blockchain Developer",
+    "company": "Pinnacle IT",
+    "location": "Chennai",
+    "skills": [
+      "Rust",
+      "Pandas",
+      "Tableau",
+      "Django"
+    ],
+    "description": "Exciting opportunity for a Blockchain Developer at Pinnacle IT in Chennai. Join our dynamic team to work on cutting-edge projects involving Rust, Pandas."
+  },
+  {
+    "id": 54,
+    "title": "Frontend Developer",
+    "company": "Byte Master",
+    "location": "Pune",
+    "skills": [
+      "Java",
+      "Docker",
+      "C#",
+      "C++"
+    ],
+    "description": "Exciting opportunity for a Frontend Developer at Byte Master in Pune. Join our dynamic team to work on cutting-edge projects involving Java, Docker."
+  },
+  {
+    "id": 55,
+    "title": "PHP Developer",
+    "company": "Byte Master",
+    "location": "Gurgaon",
+    "skills": [
+      "Go",
+      "PostgreSQL",
+      "Express",
+      "C#",
+      "Pandas"
+    ],
+    "description": "Exciting opportunity for a PHP Developer at Byte Master in Gurgaon. Join our dynamic team to work on cutting-edge projects involving Go, PostgreSQL."
+  },
+  {
+    "id": 56,
+    "title": "Cloud Architect",
+    "company": "Future Soft",
+    "location": "Remote",
+    "skills": [
+      "Angular",
+      "TensorFlow",
+      "PyTorch",
+      "AWS",
+      "React"
+    ],
+    "description": "Exciting opportunity for a Cloud Architect at Future Soft in Remote. Join our dynamic team to work on cutting-edge projects involving Angular, TensorFlow."
+  },
+  {
+    "id": 57,
+    "title": "Python Developer",
+    "company": "Global Tech",
+    "location": "Delhi",
+    "skills": [
+      "React",
+      "Go",
+      "Flutter",
+      "Docker",
+      "Java"
+    ],
+    "description": "Exciting opportunity for a Python Developer at Global Tech in Delhi. Join our dynamic team to work on cutting-edge projects involving React, Go."
+  },
+  {
+    "id": 58,
+    "title": "Blockchain Developer",
+    "company": "Vantage Point",
+    "location": "Gurgaon",
+    "skills": [
+      "Hadoop",
+      "Node.js",
+      "TensorFlow",
+      "SQL"
+    ],
+    "description": "Exciting opportunity for a Blockchain Developer at Vantage Point in Gurgaon. Join our dynamic team to work on cutting-edge projects involving Hadoop, Node.js."
+  },
+  {
+    "id": 59,
+    "title": "Embedded Systems Engineer",
+    "company": "Byte Master",
+    "location": "Bangalore",
+    "skills": [
+      "Node.js",
+      "C#",
+      "AWS"
+    ],
+    "description": "Exciting opportunity for a Embedded Systems Engineer at Byte Master in Bangalore. Join our dynamic team to work on cutting-edge projects involving Node.js, C#."
+  },
+  {
+    "id": 60,
+    "title": "System Administrator",
+    "company": "NextGen Systems",
+    "location": "Bangalore",
+    "skills": [
+      "Express",
+      "Rust",
+      "PostgreSQL",
+      "PyTorch"
+    ],
+    "description": "Exciting opportunity for a System Administrator at NextGen Systems in Bangalore. Join our dynamic team to work on cutting-edge projects involving Express, Rust."
+  },
+  {
+    "id": 61,
+    "title": "React Developer",
+    "company": "Zenith Apps",
+    "location": "Remote",
+    "skills": [
+      "Pandas",
+      "Angular",
+      "Rust",
+      "Java",
+      "React"
+    ],
+    "description": "Exciting opportunity for a React Developer at Zenith Apps in Remote. Join our dynamic team to work on cutting-edge projects involving Pandas, Angular."
+  },
+  {
+    "id": 62,
+    "title": "Product Manager",
+    "company": "Tech Giants",
+    "location": "Kolkata",
+    "skills": [
+      "React",
+      "Hadoop",
+      "Spring Boot",
+      "PyTorch",
+      "Angular"
+    ],
+    "description": "Exciting opportunity for a Product Manager at Tech Giants in Kolkata. Join our dynamic team to work on cutting-edge projects involving React, Hadoop."
+  },
+  {
+    "id": 63,
+    "title": "Machine Learning Engineer",
+    "company": "Zenith Apps",
+    "location": "Remote",
+    "skills": [
+      "Spark",
+      "Kubernetes",
+      "Flask"
+    ],
+    "description": "Exciting opportunity for a Machine Learning Engineer at Zenith Apps in Remote. Join our dynamic team to work on cutting-edge projects involving Spark, Kubernetes."
+  },
+  {
+    "id": 64,
+    "title": "Cloud Architect",
+    "company": "Core Dynamics",
+    "location": "Remote",
+    "skills": [
+      "Flask",
+      "Python",
+      "C#"
+    ],
+    "description": "Exciting opportunity for a Cloud Architect at Core Dynamics in Remote. Join our dynamic team to work on cutting-edge projects involving Flask, Python."
+  },
+  {
+    "id": 65,
+    "title": "Embedded Systems Engineer",
+    "company": "Pinnacle IT",
+    "location": "Remote",
+    "skills": [
+      "TensorFlow",
+      "PyTorch",
+      "AWS"
+    ],
+    "description": "Exciting opportunity for a Embedded Systems Engineer at Pinnacle IT in Remote. Join our dynamic team to work on cutting-edge projects involving TensorFlow, PyTorch."
+  },
+  {
+    "id": 66,
+    "title": "Data Analyst",
+    "company": "Global Tech",
+    "location": "Remote",
+    "skills": [
+      "Flutter",
+      "Swift",
+      "Spark"
+    ],
+    "description": "Exciting opportunity for a Data Analyst at Global Tech in Remote. Join our dynamic team to work on cutting-edge projects involving Flutter, Swift."
+  },
+  {
+    "id": 67,
+    "title": "Data Analyst",
+    "company": "Data Sphere",
+    "location": "Jaipur",
+    "skills": [
+      "Angular",
+      "Go",
+      "Hadoop"
+    ],
+    "description": "Exciting opportunity for a Data Analyst at Data Sphere in Jaipur. Join our dynamic team to work on cutting-edge projects involving Angular, Go."
+  },
+  {
+    "id": 68,
+    "title": "Blockchain Developer",
+    "company": "Future Soft",
+    "location": "Pune",
+    "skills": [
+      "MongoDB",
+      "Spark",
+      "Pandas"
+    ],
+    "description": "Exciting opportunity for a Blockchain Developer at Future Soft in Pune. Join our dynamic team to work on cutting-edge projects involving MongoDB, Spark."
+  },
+  {
+    "id": 69,
+    "title": "Angular Developer",
+    "company": "Logic Gate",
+    "location": "Ahmedabad",
+    "skills": [
+      "TensorFlow",
+      "Java",
+      "Swift"
+    ],
+    "description": "Exciting opportunity for a Angular Developer at Logic Gate in Ahmedabad. Join our dynamic team to work on cutting-edge projects involving TensorFlow, Java."
+  },
+  {
+    "id": 70,
+    "title": "Data Scientist",
+    "company": "Tech Giants",
+    "location": "Noida",
+    "skills": [
+      "Tableau",
+      "Go",
+      "Pandas",
+      "Angular"
+    ],
+    "description": "Exciting opportunity for a Data Scientist at Tech Giants in Noida. Join our dynamic team to work on cutting-edge projects involving Tableau, Go."
+  },
+  {
+    "id": 71,
+    "title": "Mobile App Developer",
+    "company": "Swift Logic",
+    "location": "Remote",
+    "skills": [
+      "Java",
+      "AWS",
+      "Angular"
+    ],
+    "description": "Exciting opportunity for a Mobile App Developer at Swift Logic in Remote. Join our dynamic team to work on cutting-edge projects involving Java, AWS."
+  },
+  {
+    "id": 72,
+    "title": "QA Automation Engineer",
+    "company": "Tech Synergy",
+    "location": "Remote",
+    "skills": [
+      "MongoDB",
+      "Java",
+      "JavaScript"
+    ],
+    "description": "Exciting opportunity for a QA Automation Engineer at Tech Synergy in Remote. Join our dynamic team to work on cutting-edge projects involving MongoDB, Java."
+  },
+  {
+    "id": 73,
+    "title": "Mobile App Developer",
+    "company": "Byte Master",
+    "location": "Indore",
+    "skills": [
+      "C++",
+      "Tableau",
+      "Spring Boot"
+    ],
+    "description": "Exciting opportunity for a Mobile App Developer at Byte Master in Indore. Join our dynamic team to work on cutting-edge projects involving C++, Tableau."
+  },
+  {
+    "id": 74,
+    "title": "Product Manager",
+    "company": "Innovate Labs",
+    "location": "Remote",
+    "skills": [
+      "Go",
+      "Kubernetes",
+      "Flask"
+    ],
+    "description": "Exciting opportunity for a Product Manager at Innovate Labs in Remote. Join our dynamic team to work on cutting-edge projects involving Go, Kubernetes."
+  },
+  {
+    "id": 75,
+    "title": "DevOps Engineer",
+    "company": "Swift Logic",
+    "location": "Indore",
+    "skills": [
+      "Django",
+      "Vue",
+      "Pandas"
+    ],
+    "description": "Exciting opportunity for a DevOps Engineer at Swift Logic in Indore. Join our dynamic team to work on cutting-edge projects involving Django, Vue."
+  },
+  {
+    "id": 76,
+    "title": "Machine Learning Engineer",
+    "company": "Data Sphere",
+    "location": "Bangalore",
+    "skills": [
+      "Spark",
+      "Flask",
+      "Angular"
+    ],
+    "description": "Exciting opportunity for a Machine Learning Engineer at Data Sphere in Bangalore. Join our dynamic team to work on cutting-edge projects involving Spark, Flask."
+  },
+  {
+    "id": 77,
+    "title": "UI/UX Designer",
+    "company": "Web Solutions",
+    "location": "Remote",
+    "skills": [
+      "PostgreSQL",
+      "Python",
+      "Node.js"
+    ],
+    "description": "Exciting opportunity for a UI/UX Designer at Web Solutions in Remote. Join our dynamic team to work on cutting-edge projects involving PostgreSQL, Python."
+  },
+  {
+    "id": 78,
+    "title": "DevOps Engineer",
+    "company": "Skyline Tech",
+    "location": "Hyderabad",
+    "skills": [
+      "Angular",
+      "Express",
+      "Python"
+    ],
+    "description": "Exciting opportunity for a DevOps Engineer at Skyline Tech in Hyderabad. Join our dynamic team to work on cutting-edge projects involving Angular, Express."
+  },
+  {
+    "id": 79,
+    "title": "Angular Developer",
+    "company": "Innovate Labs",
+    "location": "Kolkata",
+    "skills": [
+      "PostgreSQL",
+      "Kotlin",
+      "Pandas",
+      "Express",
+      "Node.js"
+    ],
+    "description": "Exciting opportunity for a Angular Developer at Innovate Labs in Kolkata. Join our dynamic team to work on cutting-edge projects involving PostgreSQL, Kotlin."
+  },
+  {
+    "id": 80,
+    "title": "Technical Architect",
+    "company": "Coders Hub",
+    "location": "Noida",
+    "skills": [
+      "Java",
+      "Azure",
+      "Node.js"
+    ],
+    "description": "Exciting opportunity for a Technical Architect at Coders Hub in Noida. Join our dynamic team to work on cutting-edge projects involving Java, Azure."
+  },
+  {
+    "id": 81,
+    "title": "Mobile App Developer",
+    "company": "Future Soft",
+    "location": "Indore",
+    "skills": [
+      "C#",
+      "JavaScript",
+      "SQL",
+      "Rust",
+      "Express"
+    ],
+    "description": "Exciting opportunity for a Mobile App Developer at Future Soft in Indore. Join our dynamic team to work on cutting-edge projects involving C#, JavaScript."
+  },
+  {
+    "id": 82,
+    "title": "Data Scientist",
+    "company": "Data Sphere",
+    "location": "Mumbai",
+    "skills": [
+      "Python",
+      "Swift",
+      "TensorFlow",
+      "Docker"
+    ],
+    "description": "Exciting opportunity for a Data Scientist at Data Sphere in Mumbai. Join our dynamic team to work on cutting-edge projects involving Python, Swift."
+  },
+  {
+    "id": 83,
+    "title": "Cloud Architect",
+    "company": "Tech Giants",
+    "location": "Jaipur",
+    "skills": [
+      "Node.js",
+      "Java",
+      "Spring Boot",
+      "SQL",
+      "JavaScript"
+    ],
+    "description": "Exciting opportunity for a Cloud Architect at Tech Giants in Jaipur. Join our dynamic team to work on cutting-edge projects involving Node.js, Java."
+  },
+  {
+    "id": 84,
+    "title": "Angular Developer",
+    "company": "Core Dynamics",
+    "location": "Indore",
+    "skills": [
+      "Kubernetes",
+      "Spark",
+      "SQL",
+      "React"
+    ],
+    "description": "Exciting opportunity for a Angular Developer at Core Dynamics in Indore. Join our dynamic team to work on cutting-edge projects involving Kubernetes, Spark."
+  },
+  {
+    "id": 85,
+    "title": "Technical Architect",
+    "company": "Tech Synergy",
+    "location": "Ahmedabad",
+    "skills": [
+      "Flask",
+      "Rust",
+      "C#"
+    ],
+    "description": "Exciting opportunity for a Technical Architect at Tech Synergy in Ahmedabad. Join our dynamic team to work on cutting-edge projects involving Flask, Rust."
+  },
+  {
+    "id": 86,
+    "title": "QA Automation Engineer",
+    "company": "Web Solutions",
+    "location": "Pune",
+    "skills": [
+      "Pandas",
+      "TensorFlow",
+      "Angular",
+      "Git",
+      "C#"
+    ],
+    "description": "Exciting opportunity for a QA Automation Engineer at Web Solutions in Pune. Join our dynamic team to work on cutting-edge projects involving Pandas, TensorFlow."
+  },
+  {
+    "id": 87,
+    "title": "QA Automation Engineer",
+    "company": "Swift Logic",
+    "location": "Jaipur",
+    "skills": [
+      "Flutter",
+      "Pandas",
+      "Kubernetes"
+    ],
+    "description": "Exciting opportunity for a QA Automation Engineer at Swift Logic in Jaipur. Join our dynamic team to work on cutting-edge projects involving Flutter, Pandas."
+  },
+  {
+    "id": 88,
+    "title": "Node.js Developer",
+    "company": "Swift Logic",
+    "location": "Ahmedabad",
+    "skills": [
+      "Spring Boot",
+      "Python",
+      "AWS",
+      "Kotlin",
+      "C++"
+    ],
+    "description": "Exciting opportunity for a Node.js Developer at Swift Logic in Ahmedabad. Join our dynamic team to work on cutting-edge projects involving Spring Boot, Python."
+  },
+  {
+    "id": 89,
+    "title": "Product Manager",
+    "company": "Data Sphere",
+    "location": "Hyderabad",
+    "skills": [
+      "Go",
+      "TensorFlow",
+      "Rust",
+      "Azure",
+      "SQL"
+    ],
+    "description": "Exciting opportunity for a Product Manager at Data Sphere in Hyderabad. Join our dynamic team to work on cutting-edge projects involving Go, TensorFlow."
+  },
+  {
+    "id": 90,
+    "title": "React Developer",
+    "company": "Byte Master",
+    "location": "Hyderabad",
+    "skills": [
+      "Swift",
+      "React",
+      "SQL",
+      "Flutter",
+      "Tableau"
+    ],
+    "description": "Exciting opportunity for a React Developer at Byte Master in Hyderabad. Join our dynamic team to work on cutting-edge projects involving Swift, React."
+  },
+  {
+    "id": 91,
+    "title": "Data Analyst",
+    "company": "Pixel Perfect",
+    "location": "Remote",
+    "skills": [
+      "Vue",
+      "Angular",
+      "Kotlin",
+      "Git"
+    ],
+    "description": "Exciting opportunity for a Data Analyst at Pixel Perfect in Remote. Join our dynamic team to work on cutting-edge projects involving Vue, Angular."
+  },
+  {
+    "id": 92,
+    "title": "System Administrator",
+    "company": "Skyline Tech",
+    "location": "Bangalore",
+    "skills": [
+      "Hadoop",
+      "Swift",
+      "Django",
+      "Vue"
+    ],
+    "description": "Exciting opportunity for a System Administrator at Skyline Tech in Bangalore. Join our dynamic team to work on cutting-edge projects involving Hadoop, Swift."
+  },
+  {
+    "id": 93,
+    "title": "Embedded Systems Engineer",
+    "company": "Data Sphere",
+    "location": "Kolkata",
+    "skills": [
+      "Spring Boot",
+      "Git",
+      "Hadoop"
+    ],
+    "description": "Exciting opportunity for a Embedded Systems Engineer at Data Sphere in Kolkata. Join our dynamic team to work on cutting-edge projects involving Spring Boot, Git."
+  },
+  {
+    "id": 94,
+    "title": "Mobile App Developer",
+    "company": "Core Dynamics",
+    "location": "Gurgaon",
+    "skills": [
+      "Node.js",
+      "Pandas",
+      "C++",
+      "Hadoop",
+      "Vue"
+    ],
+    "description": "Exciting opportunity for a Mobile App Developer at Core Dynamics in Gurgaon. Join our dynamic team to work on cutting-edge projects involving Node.js, Pandas."
+  },
+  {
+    "id": 95,
+    "title": "UI/UX Designer",
+    "company": "Tech Giants",
+    "location": "Indore",
+    "skills": [
+      "Node.js",
+      "Kotlin",
+      "Vue",
+      "Angular"
+    ],
+    "description": "Exciting opportunity for a UI/UX Designer at Tech Giants in Indore. Join our dynamic team to work on cutting-edge projects involving Node.js, Kotlin."
+  },
+  {
+    "id": 96,
+    "title": "Embedded Systems Engineer",
+    "company": "Logic Gate",
+    "location": "Ahmedabad",
+    "skills": [
+      "Spark",
+      "Django",
+      "TensorFlow",
+      "Angular"
+    ],
+    "description": "Exciting opportunity for a Embedded Systems Engineer at Logic Gate in Ahmedabad. Join our dynamic team to work on cutting-edge projects involving Spark, Django."
+  },
+  {
+    "id": 97,
+    "title": "Cloud Architect",
+    "company": "Future Soft",
+    "location": "Kolkata",
+    "skills": [
+      "AWS",
+      "Flutter",
+      "Django",
+      "Go"
+    ],
+    "description": "Exciting opportunity for a Cloud Architect at Future Soft in Kolkata. Join our dynamic team to work on cutting-edge projects involving AWS, Flutter."
+  },
+  {
+    "id": 98,
+    "title": "UI/UX Designer",
+    "company": "Swift Logic",
+    "location": "Hyderabad",
+    "skills": [
+      "Express",
+      "Vue",
+      "Kotlin",
+      "Tableau"
+    ],
+    "description": "Exciting opportunity for a UI/UX Designer at Swift Logic in Hyderabad. Join our dynamic team to work on cutting-edge projects involving Express, Vue."
+  },
+  {
+    "id": 99,
+    "title": "Full Stack Developer",
+    "company": "Skyline Tech",
+    "location": "Gurgaon",
+    "skills": [
+      "Express",
+      "Pandas",
+      "Python"
+    ],
+    "description": "Exciting opportunity for a Full Stack Developer at Skyline Tech in Gurgaon. Join our dynamic team to work on cutting-edge projects involving Express, Pandas."
+  },
+  {
+    "id": 100,
+    "title": "Embedded Systems Engineer",
+    "company": "Future Soft",
+    "location": "Mumbai",
+    "skills": [
+      "Hadoop",
+      "Flutter",
+      "Express",
+      "JavaScript",
+      "Tableau"
+    ],
+    "description": "Exciting opportunity for a Embedded Systems Engineer at Future Soft in Mumbai. Join our dynamic team to work on cutting-edge projects involving Hadoop, Flutter."
+  },
+  {
+    "id": 101,
+    "title": "Cybersecurity Analyst",
+    "company": "Global Tech",
+    "location": "Ahmedabad",
+    "skills": [
+      "React",
+      "JavaScript",
+      "PostgreSQL"
+    ],
+    "description": "Exciting opportunity for a Cybersecurity Analyst at Global Tech in Ahmedabad. Join our dynamic team to work on cutting-edge projects involving React, JavaScript."
+  },
+  {
+    "id": 102,
+    "title": "Backend Developer",
+    "company": "Global Tech",
+    "location": "Chennai",
+    "skills": [
+      "Tableau",
+      "Kotlin",
+      "Hadoop",
+      "MongoDB"
+    ],
+    "description": "Exciting opportunity for a Backend Developer at Global Tech in Chennai. Join our dynamic team to work on cutting-edge projects involving Tableau, Kotlin."
+  },
+  {
+    "id": 103,
+    "title": "DevOps Engineer",
+    "company": "Vantage Point",
+    "location": "Hyderabad",
+    "skills": [
+      "Vue",
+      "Express",
+      "SQL",
+      "C#",
+      "Spark"
+    ],
+    "description": "Exciting opportunity for a DevOps Engineer at Vantage Point in Hyderabad. Join our dynamic team to work on cutting-edge projects involving Vue, Express."
+  },
+  {
+    "id": 104,
+    "title": "Frontend Developer",
+    "company": "Skyline Tech",
+    "location": "Remote",
+    "skills": [
+      "Spark",
+      "Express",
+      "Git",
+      "Kotlin"
+    ],
+    "description": "Exciting opportunity for a Frontend Developer at Skyline Tech in Remote. Join our dynamic team to work on cutting-edge projects involving Spark, Express."
+  },
+  {
+    "id": 105,
+    "title": "Python Developer",
+    "company": "Coders Hub",
+    "location": "Pune",
+    "skills": [
+      "Git",
+      "Spark",
+      "TensorFlow"
+    ],
+    "description": "Exciting opportunity for a Python Developer at Coders Hub in Pune. Join our dynamic team to work on cutting-edge projects involving Git, Spark."
+  },
+  {
+    "id": 106,
+    "title": "Embedded Systems Engineer",
+    "company": "Swift Logic",
+    "location": "Gurgaon",
+    "skills": [
+      "Flutter",
+      "Git",
+      "Rust"
+    ],
+    "description": "Exciting opportunity for a Embedded Systems Engineer at Swift Logic in Gurgaon. Join our dynamic team to work on cutting-edge projects involving Flutter, Git."
+  },
+  {
+    "id": 107,
+    "title": "Angular Developer",
+    "company": "Tech Giants",
+    "location": "Indore",
+    "skills": [
+      "AWS",
+      "Flutter",
+      "React",
+      "Express"
+    ],
+    "description": "Exciting opportunity for a Angular Developer at Tech Giants in Indore. Join our dynamic team to work on cutting-edge projects involving AWS, Flutter."
+  },
+  {
+    "id": 108,
+    "title": "System Administrator",
+    "company": "Vantage Point",
+    "location": "Noida",
+    "skills": [
+      "Spring Boot",
+      "PyTorch",
+      "Git",
+      "Flutter",
+      "Go"
+    ],
+    "description": "Exciting opportunity for a System Administrator at Vantage Point in Noida. Join our dynamic team to work on cutting-edge projects involving Spring Boot, PyTorch."
+  },
+  {
+    "id": 109,
+    "title": "Data Analyst",
+    "company": "Byte Master",
+    "location": "Chennai",
+    "skills": [
+      "C#",
+      "C++",
+      "Angular"
+    ],
+    "description": "Exciting opportunity for a Data Analyst at Byte Master in Chennai. Join our dynamic team to work on cutting-edge projects involving C#, C++."
+  },
+  {
+    "id": 110,
+    "title": "UI/UX Designer",
+    "company": "Tech Giants",
+    "location": "Pune",
+    "skills": [
+      "Express",
+      "Go",
+      "JavaScript",
+      "Rust"
+    ],
+    "description": "Exciting opportunity for a UI/UX Designer at Tech Giants in Pune. Join our dynamic team to work on cutting-edge projects involving Express, Go."
+  },
+  {
+    "id": 111,
+    "title": "Technical Architect",
+    "company": "Pinnacle IT",
+    "location": "Pune",
+    "skills": [
+      "React",
+      "Kubernetes",
+      "Rust",
+      "Python",
+      "Kotlin"
+    ],
+    "description": "Exciting opportunity for a Technical Architect at Pinnacle IT in Pune. Join our dynamic team to work on cutting-edge projects involving React, Kubernetes."
+  },
+  {
+    "id": 112,
+    "title": "Node.js Developer",
+    "company": "Vantage Point",
+    "location": "Indore",
+    "skills": [
+      "Flask",
+      "C#",
+      "Django",
+      "Spring Boot"
+    ],
+    "description": "Exciting opportunity for a Node.js Developer at Vantage Point in Indore. Join our dynamic team to work on cutting-edge projects involving Flask, C#."
+  },
+  {
+    "id": 113,
+    "title": "Cloud Architect",
+    "company": "Vantage Point",
+    "location": "Bangalore",
+    "skills": [
+      "PyTorch",
+      "Swift",
+      "Spring Boot"
+    ],
+    "description": "Exciting opportunity for a Cloud Architect at Vantage Point in Bangalore. Join our dynamic team to work on cutting-edge projects involving PyTorch, Swift."
+  },
+  {
+    "id": 114,
+    "title": "Mobile App Developer",
+    "company": "Cloud Nine",
+    "location": "Jaipur",
+    "skills": [
+      "Kotlin",
+      "MongoDB",
+      "TensorFlow",
+      "Pandas",
+      "Hadoop"
+    ],
+    "description": "Exciting opportunity for a Mobile App Developer at Cloud Nine in Jaipur. Join our dynamic team to work on cutting-edge projects involving Kotlin, MongoDB."
+  },
+  {
+    "id": 115,
+    "title": "Data Analyst",
+    "company": "Tech Giants",
+    "location": "Indore",
+    "skills": [
+      "TensorFlow",
+      "Django",
+      "MongoDB",
+      "C#"
+    ],
+    "description": "Exciting opportunity for a Data Analyst at Tech Giants in Indore. Join our dynamic team to work on cutting-edge projects involving TensorFlow, Django."
+  },
+  {
+    "id": 116,
+    "title": "Software Engineer",
+    "company": "Innovate Labs",
+    "location": "Kolkata",
+    "skills": [
+      "Java",
+      "Angular",
+      "Express",
+      "React",
+      "PostgreSQL"
+    ],
+    "description": "Exciting opportunity for a Software Engineer at Innovate Labs in Kolkata. Join our dynamic team to work on cutting-edge projects involving Java, Angular."
+  },
+  {
+    "id": 117,
+    "title": "Software Engineer",
+    "company": "Alpha Corp",
+    "location": "Noida",
+    "skills": [
+      "Java",
+      "Kubernetes",
+      "Rust",
+      "C#",
+      "Vue"
+    ],
+    "description": "Exciting opportunity for a Software Engineer at Alpha Corp in Noida. Join our dynamic team to work on cutting-edge projects involving Java, Kubernetes."
+  },
+  {
+    "id": 118,
+    "title": "Embedded Systems Engineer",
+    "company": "Coders Hub",
+    "location": "Jaipur",
+    "skills": [
+      "Vue",
+      "TensorFlow",
+      "Node.js",
+      "AWS"
+    ],
+    "description": "Exciting opportunity for a Embedded Systems Engineer at Coders Hub in Jaipur. Join our dynamic team to work on cutting-edge projects involving Vue, TensorFlow."
+  },
+  {
+    "id": 119,
+    "title": "System Administrator",
+    "company": "Cloud Nine",
+    "location": "Gurgaon",
+    "skills": [
+      "JavaScript",
+      "Django",
+      "Go",
+      "Flask",
+      "Vue"
+    ],
+    "description": "Exciting opportunity for a System Administrator at Cloud Nine in Gurgaon. Join our dynamic team to work on cutting-edge projects involving JavaScript, Django."
+  },
+  {
+    "id": 120,
+    "title": "Data Scientist",
+    "company": "Byte Master",
+    "location": "Delhi",
+    "skills": [
+      "Tableau",
+      "Node.js",
+      "Spark",
+      "Vue"
+    ],
+    "description": "Exciting opportunity for a Data Scientist at Byte Master in Delhi. Join our dynamic team to work on cutting-edge projects involving Tableau, Node.js."
+  },
+  {
+    "id": 121,
+    "title": "Angular Developer",
+    "company": "Cloud Nine",
+    "location": "Hyderabad",
+    "skills": [
+      "TensorFlow",
+      "Spark",
+      "Flutter",
+      "Python",
+      "Kotlin"
+    ],
+    "description": "Exciting opportunity for a Angular Developer at Cloud Nine in Hyderabad. Join our dynamic team to work on cutting-edge projects involving TensorFlow, Spark."
+  },
+  {
+    "id": 122,
+    "title": "Product Manager",
+    "company": "Zenith Apps",
+    "location": "Gurgaon",
+    "skills": [
+      "Spring Boot",
+      "SQL",
+      "Tableau"
+    ],
+    "description": "Exciting opportunity for a Product Manager at Zenith Apps in Gurgaon. Join our dynamic team to work on cutting-edge projects involving Spring Boot, SQL."
+  },
+  {
+    "id": 123,
+    "title": "System Administrator",
+    "company": "Future Soft",
+    "location": "Jaipur",
+    "skills": [
+      "Docker",
+      "Pandas",
+      "Go",
+      "Kotlin"
+    ],
+    "description": "Exciting opportunity for a System Administrator at Future Soft in Jaipur. Join our dynamic team to work on cutting-edge projects involving Docker, Pandas."
+  },
+  {
+    "id": 124,
+    "title": "Cloud Architect",
+    "company": "Zenith Apps",
+    "location": "Pune",
+    "skills": [
+      "MongoDB",
+      "TensorFlow",
+      "C++",
+      "Kotlin"
+    ],
+    "description": "Exciting opportunity for a Cloud Architect at Zenith Apps in Pune. Join our dynamic team to work on cutting-edge projects involving MongoDB, TensorFlow."
+  },
+  {
+    "id": 125,
+    "title": "PHP Developer",
+    "company": "Tech Giants",
+    "location": "Mumbai",
+    "skills": [
+      "Flutter",
+      "C#",
+      "MongoDB"
+    ],
+    "description": "Exciting opportunity for a PHP Developer at Tech Giants in Mumbai. Join our dynamic team to work on cutting-edge projects involving Flutter, C#."
+  }
+]

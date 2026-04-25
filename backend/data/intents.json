@@ -1,0 +1,129 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi",
+        "Hello",
+        "Hey",
+        "Good day",
+        "Hi there",
+        "Greetings",
+        "Hello bot"
+      ],
+      "responses": [
+        "Hello! I am your Job Assistant. How can I help you today?",
+        "Hi there! Ready to find your dream job?",
+        "Greetings! How can I assist you with your career search?"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye",
+        "See you later",
+        "Goodbye",
+        "Thanks for the help",
+        "I'm done",
+        "Have a nice day"
+      ],
+      "responses": [
+        "Goodbye! Good luck with your job search.",
+        "See you later! Feel free to come back if you need more help.",
+        "Have a great day! Keep searching and stay positive."
+      ]
+    },
+    {
+      "tag": "job_search",
+      "patterns": [
+        "Find me a job",
+        "I am looking for a job",
+        "Search jobs",
+        "Available vacancies",
+        "Jobs in Pune",
+        "Jobs in Bangalore",
+        "Jobs in Mumbai",
+        "Jobs in Hyderabad",
+        "Jobs in Delhi",
+        "Jobs in Chennai",
+        "Software engineer jobs",
+        "Python developer roles",
+        "Data science positions",
+        "Frontend developer jobs",
+        "Backend openings",
+        "Full stack developer vacancies",
+        "Any openings for freshers?",
+        "Can you find some jobs for me?",
+        "Show me some career opportunities",
+        "Looking for work in Pune",
+        "Hiring in Bangalore",
+        "Search for roles in Mumbai",
+        "IT jobs in Hyderabad"
+      ],
+      "responses": [
+        "Sure, I can help with that. What role or location are you interested in?",
+        "I'll search my database. Tell me the job title or city you prefer.",
+        "Looking for jobs... Please specify the role and location."
+      ]
+    },
+    {
+      "tag": "resume_tips",
+      "patterns": [
+        "How to improve my resume?",
+        "Resume tips",
+        "CV help",
+        "Make my resume better",
+        "What should I put in my resume?",
+        "How to write a professional CV?",
+        "Resume advice for freshers"
+      ],
+      "responses": [
+        "Keep your resume concise (1-2 pages), use strong action verbs, and quantify your achievements (e.g., 'Increased efficiency by 20%').",
+        "Ensure your contact info is up to date and your skills match the job description. Use a clean, readable font.",
+        "A good resume highlights your key projects and internships. Focus on impact, not just responsibilities."
+      ]
+    },
+    {
+      "tag": "interview_tips",
+      "patterns": [
+        "How to prepare for an interview?",
+        "Interview questions",
+        "Common interview questions",
+        "Tips for job interview",
+        "How to handle behavioral questions?",
+        "Mock interview help",
+        "What to wear for an interview?"
+      ],
+      "responses": [
+        "Research the company thoroughly, practice common questions like 'Tell me about yourself', and prepare your own questions for the interviewer.",
+        "Use the STAR method (Situation, Task, Action, Result) for behavioral questions. It helps you give structured answers.",
+        "Stay calm, maintain eye contact, and dress professionally (usually business formal or business casual depending on the company)."
+      ]
+    },
+    {
+      "tag": "skill_suggestions",
+      "patterns": [
+        "What skills do I need for software engineering?",
+        "Top skills for data science",
+        "What should I learn for frontend development?",
+        "Important skills for freshers",
+        "Technologies to learn in 2024",
+        "How to upskill myself?"
+      ],
+      "responses": [
+        "For Software Engineering, focus on Data Structures, Algorithms, and a language like Java, Python, or C++. Version control (Git) is also essential.",
+        "For Data Science, learn Python (Pandas, Numpy), SQL, and basic Machine Learning concepts. Statistics is also key.",
+        "For Frontend, master HTML, CSS, and JavaScript. Learn a framework like React or Vue and understand responsive design."
+      ]
+    },
+    {
+      "tag": "fallback",
+      "patterns": [],
+      "responses": [
+        "I'm sorry, I didn't quite understand that. Could you please rephrase?",
+        "I am still learning! Can you try asking in a different way?",
+        "I'm not sure how to help with that. Try asking about jobs, resume tips, or interview questions."
+      ]
+    }
+  ]
+}
